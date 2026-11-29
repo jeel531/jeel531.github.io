@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#070c1b">
+  <title>JEEL VAGHANI — 3D Offline Action City</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-512.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="sceneWrap"></div>
+
+  <!-- Top-Left Player Status (Never Out + Zero Car Damage + Cash + District) -->
+  <header id="hudTopLeft" class="glass">
+    <div class="brand-row">
+      <div class="badge-jv">JV</div>
+      <div>
+        <div class="brand-title">JEEL VAGHANI</div>
+        <div id="districtLabel" class="district-sub">JV DOWNTOWN PLAZA</div>
+      </div>
+    </div>
+    <div class="stats-row">
+      <span id="hpPill" class="pill hp-pill">HP ∞ • NO OUT</span>
+      <span id="carPill" class="pill car-pill">CAR 0% DMG</span>
+      <span id="cashPill" class="pill cash-pill">$5,000</span>
+      <span id="dbPill" class="pill db-pill">DB: IN-APK</span>
+    </div>
+  </header>
+
+  <!-- Top-Center Mission Banner & Toast -->
+  <section id="missionBox" class="glass">
+    <div class="mission-top">
+      <span id="missionTag">MISSION 1/6</span>
+      <span id="missionDist" class="mission-dist">0m</span>
+    </div>
+    <strong id="missionTitle">Reach JV Neon Garage</strong>
+    <div id="missionDesc" class="mission-desc">Grab a sports car — 0% damage!</div>
+  </section>
+
+  <div id="toastBanner" class="toast-banner hidden"></div>
+
+  <!-- Top-Right Wanted Stars + Minimap + Quick Buttons -->
+  <div id="hudTopRight">
+    <div class="top-actions glass">
+      <button id="btnClearStars" class="mini-btn clear-btn hidden" title="Clear Wanted">CLEAR ★</button>
+      <button id="btnGarage" class="mini-btn gold-btn" title="Garage & Offline DB">🚗 DB</button>
+      <button id="btnCam" class="mini-btn" title="Camera (V)">📷 3D</button>
+      <button id="btnLang" class="mini-btn">EN/ગુજ</button>
+      <button id="btnSound" class="mini-btn">🔊</button>
+      <button id="btnPause" class="mini-btn">⏸</button>
+    </div>
+
+    <div class="wanted-row glass">
+      <span id="wantedStars">☆☆☆☆☆</span>
+      <span id="wantedStatus" class="wanted-status">SAFE</span>
+    </div>
+
+    <div id="minimapWrap" class="glass">
+      <canvas id="minimap" width="136" height="136"></canvas>
+    </div>
+  </div>
+
+  <!-- Left Virtual Joystick -->
+  <div id="joystick">
+    <div id="stick"></div>
+  </div>
+
+  <!-- Right Action Cluster (Mobile & Touch Controls) -->
+  <div id="actionCluster">
+    <div class="sub-actions">
+      <button id="btnWeapon" class="pill-btn weapon-btn">🔫 AK-47</button>
+      <button id="btnNitro" class="pill-btn nitro-btn">⚡ BOOST</button>
+      <button id="btnP2Fire" class="pill-btn p2-btn hidden">P2 🔥</button>
+    </div>
+    <div class="main-actions">
+      <button id="btnEnterCar" class="round-btn car-btn">CAR</button>
+      <button id="btnFire" class="round-btn fire-btn">FIRE</button>
+    </div>
+  </div>
+
+  <div class="watermark">JEEL VAGHANI • OFFLINE IN-APK EDITION</div>
+
+  <!-- Garage & In-APK Database Modal -->
+  <section id="garageModal" class="modal hidden">
+    <div class="modal-card glass wide">
+      <div class="modal-head">
+        <div>
+          <h2 id="garageHeading">🚗 JV GARAGE & OFFLINE DATABASE</h2>
+          <p id="garageSub">100% Stored Inside APK • Works Even When PC-106 Is OFF • 0% Car Damage</p>
+        </div>
+        <button id="btnCloseGarage" class="close-btn">✕</button>
+      </div>
+      <div id="garageGrid" class="vehicle-grid"></div>
+      <div class="db-stats-panel">
+        <div class="db-metric"><span id="lblKills">KILLS</span><strong id="statKills">0</strong></div>
+        <div class="db-metric"><span id="lblCrashes">CAR CRASHES</span><strong id="statCrashes">0</strong></div>
+        <div class="db-metric"><span id="lblMissions">MISSIONS</span><strong id="statMissions">0</strong></div>
+        <div class="db-metric"><span id="lblCashStat">CASH</span><strong id="statCash">$5,000</strong></div>
+      </div>
+      <div id="dbLogBox" class="db-logs"></div>
+    </div>
+  </section>
+
+  <!-- Main Start Menu -->
+  <section id="menuOverlay" class="panel">
+    <div class="menu-card glass">
+      <div class="menu-icon-row">
+        <img src="icon-512.png" alt="JV" class="menu-logo-img">
+      </div>
+      <h1>JEEL VAGHANI</h1>
+      <p id="menuSubtitle" class="menu-sub">3D Vice City × Free Fire • 100% Offline APK • Built-In Database</p>
+      <div class="feature-badges">
+        <span class="f-badge">∞ NEVER OUT (GOD MODE)</span>
+        <span class="f-badge">🚗 0% CAR DAMAGE + CRASH</span>
+        <span class="f-badge">🚨 POLICE CAN'T CATCH YOU</span>
+        <span class="f-badge">💾 DATA INSIDE APK</span>
+      </div>
+      <div class="menu-buttons">
+        <button id="btnStartGame" class="primary-btn">▶ PLAY GAME</button>
+        <button id="btnTwoPlayer" class="secondary-btn">👥 LOCAL 2 PLAYER: OFF</button>
+        <button id="btnMenuLang" class="secondary-btn">🌐 LANGUAGE: ENGLISH / ગુજરાતી</button>
+      </div>
+      <div class="controls-hint">
+        PC: WASD Move/Drive • SPACE Fire • E Enter Car • Q Switch Gun • SHIFT Boost • P2: Arrows + Enter/K
+      </div>
+    </div>
+  </section>
+
+  <!-- Pause Menu -->
+  <section id="pauseOverlay" class="panel hidden">
+    <div class="menu-card glass">
+      <h2 id="pauseHeading">PAUSED — JEEL VAGHANI</h2>
+      <div class="menu-buttons">
+        <button id="btnResume" class="primary-btn">▶ RESUME</button>
+        <button id="btnPause2P" class="secondary-btn">👥 LOCAL 2 PLAYER: OFF</button>
+        <button id="btnResetSave" class="danger-btn">🗑 NEW GAME (RESET DB)</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/models3d.js"></script>
+  <script src="js/world3d.js"></script>
+  <script src="js/game3d.js"></script>
+</body>
+</html>

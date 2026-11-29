@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a102a"/>
+      <stop offset="55%" stop-color="#301c5a"/>
+      <stop offset="100%" stop-color="#140c24"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd74b"/>
+      <stop offset="100%" stop-color="#ff3b7f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" stroke="#ffd048" stroke-width="10"/>
+  <circle cx="256" cy="246" r="150" fill="url(#sun)" opacity="0.88"/>
+  <rect x="0" y="322" width="512" height="190" rx="0" fill="#0c0f22"/>
+  <polygon points="96,374 114,334 180,304 324,304 390,334 416,366 406,386 106,386" fill="#d71a3e"/>
+  <polygon points="186,311 314,311 358,335 148,335" fill="#121e3a"/>
+  <rect x="110" y="347" width="292" height="11" fill="#ffc837"/>
+  <circle cx="158" cy="386" r="26" fill="#0a0c14"/>
+  <circle cx="354" cy="386" r="26" fill="#0a0c14"/>
+  <text x="248" y="182" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="136" font-weight="900" fill="#ffd44a">JV</text>
+  <rect x="44" y="426" width="424" height="60" rx="16" fill="#0a0e1e" stroke="#ffcd41" stroke-width="4"/>
+  <text x="256" y="468" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="38" font-weight="900" fill="#ffffff">JEEL VAGHANI</text>
+</svg>

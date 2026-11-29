@@ -1,0 +1,23 @@
+{
+  "name": "Jeel Vaghani",
+  "short_name": "Jeel Vaghani",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#070c1b",
+  "theme_color": "#070c1b",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
